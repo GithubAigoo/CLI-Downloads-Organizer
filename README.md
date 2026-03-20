@@ -10,7 +10,7 @@ python organizer.py ./Downloads --dry-run
 python organizer.py ./Downloads --rules-config rules.json
 ```
 
-## MVP Behavior
+## Behavior
 
 - Non-recursive: scans only files directly inside the target directory.
 - Creates category folders automatically when needed.
