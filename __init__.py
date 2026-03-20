@@ -1,0 +1,4 @@
+"""
+Organizer CLI package.
+"""
+
