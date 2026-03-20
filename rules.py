@@ -38,8 +38,6 @@ def _normalize_extension(ext: str) -> str:
 
 
 def default_rules() -> RuleSet:
-    # Extension categories for the MVP. Edit this function to change defaults.
-    # Extensions must include the leading dot for consistency (e.g. ".png").
     return RuleSet(
         default_category="others",
         rules=(
